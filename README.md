@@ -1,16 +1,98 @@
-# React + Vite
+# 🛒 Xrfan React Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive e-commerce shopping cart project built with **React** and **Vite**.
 
-Currently, two official plugins are available:
+این پروژه یک فروشگاه اینترنتی مدرن و واکنش‌گراست که با استفاده از **React** و **Vite** ساخته شده است.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features | امکانات
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### English
 
-## Expanding the ESLint configuration
+* 🛍️ Product listing
+* 🛒 Add products to shopping cart
+* 🔢 Increase and decrease product quantity
+* 🧮 Automatic cart item count
+* 🔔 Toast notification when a product is added
+* 📦 Shopping cart panel
+* 💻 Responsive design
+* ⚛️ React Context API for state management
+* ⚡ Built with Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### فارسی
+
+* 🛍️ نمایش محصولات
+* 🛒 اضافه کردن محصولات به سبد خرید
+* 🔢 افزایش و کاهش تعداد محصولات
+* 🧮 محاسبه و نمایش تعداد محصولات سبد خرید
+* 🔔 نمایش Toast هنگام اضافه شدن محصول
+* 📦 نمایش محصولات موجود در سبد خرید
+* 💻 طراحی واکنش‌گرا
+* ⚛️ استفاده از React Context API برای مدیریت state
+* ⚡ ساخته‌شده با Vite
+
+---
+
+## 🛠️ Technologies | تکنولوژی‌ها
+
+* React
+* Vite
+* JavaScript
+* CSS
+* Bootstrap
+* React Context API
+
+---
+
+## 📸 Project Preview | پیش‌نمایش پروژه
+
+The project includes a product section where users can browse products and add them to their shopping cart.
+
+در این پروژه کاربران می‌توانند محصولات را مشاهده کرده و محصولات موردنظر خود را به سبد خرید اضافه کنند.
+
+---
+
+## ⚙️ Installation | نصب و اجرا
+
+Clone the repository:
+
+```bash
+git clone https://github.com/xrfanx/Xrfan-React-Store.git
+```
+
+Enter the project directory:
+
+```bash
+cd Xrfan-React-Store
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Then open the local URL shown in the terminal.
+
+---
+
+## 👨‍💻 Developer
+
+**Erfan Roozbehani**
+
+Frontend Developer | React Developer
+
+GitHub: [@xrfanx](https://github.com/xrfanx)
+
+---
+
+## 📄 License
+
+This project is created for learning and portfolio purposes.

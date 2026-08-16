@@ -1,0 +1,29 @@
+.toast-container {
+    position: fixed;
+    z-index: 10000;
+    max-width: 100%;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    border-radius: 1.5rem !important;
+}
+
+.toast {
+    border-radius: 1rem !important;
+}
+
+.toast-body {
+    font-size: 1rem;
+}
+
+.btn-close {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+    cursor: pointer;
+    color: var(--main-white);
+    font-size: 1rem;
+    margin-right: 0.5rem;
+}
+
+

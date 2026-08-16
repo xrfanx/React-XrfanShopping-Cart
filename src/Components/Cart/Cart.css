@@ -1,0 +1,58 @@
+.bag-sidebar {
+    position: fixed;
+    top: 0;
+    right: -200px;
+    width: 400px;
+    height: 100vh;
+    background-color: var(--white);
+    padding: 20px;
+    z-index: 9999;
+    overflow-y: auto ;
+    transition: 0.5s ease;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.bag-sidebar.active {
+    right: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+.bag-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bag-title span {
+    font-size: 1.5rem;
+    color: var(--dark);
+}
+.close-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--dark) ;
+    transition: 0.5s ease;
+    transform: rotate(0deg);
+    margin-left: 10px;
+}
+
+.close-icon:hover {
+    color: var(--main-red);
+    transform: rotate(90deg);
+}
+
+.bag-icon {
+    font-size: 2rem;
+    color: var(--main-red);
+    margin-right: 10px;
+    transition: 0.5s ease;
+}
+
+.margin0 {
+    margin: -40px 10px !important;
+    padding: 5px;
+}
+
+
